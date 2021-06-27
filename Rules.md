@@ -1,3 +1,0 @@
-You may deploy this solution on any cloud (e.g. AWS, GCP, Heroku) and use any technology you want. You can build it for example in Golang, and deploy it on AWS EKS or build it in .NET and deploy it as a webapp on Microsoft. Bonus points if you’re able to surprise us.
-
-It’s important that you are be able to explain the choices made during this assignment. Rather try to build something that doesn’t work and we have a good discussion on what you have learned then copying something of Google and not being able to explain the innerworking or the choices made.
